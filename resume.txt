@@ -1,0 +1,15 @@
+Name: John
+
+Skills:
+Python
+Machine Learning
+REST APIs
+Groq API
+AI Development
+
+Projects:
+1. AI Chatbot using Groq API
+2. Smart API App using Python
+
+Experience:
+Built applications using Python and external APIs.
