@@ -114,22 +114,21 @@ AI-Resume-Analyzer/
 
 # ⚙️ Installation & Setup
 
-## 1. Clone the repository
+# 1. Clone the repository
 
-bash
-# git clone https://github.com/yourusername/AI-Resume-Analyzer.git
+git clone https://github.com/yourusername/AI-Resume-Analyzer.git
 
 # 2. Navigate into the project
 
 cd AI-Resume-Analyzer
 
-#3. Install Dependencies
+# 3. Install Dependencies
 
 Install the required Python packages:
 
 pip install -r requirements.txt
 
-#4. Configure API Key
+# 4. Configure API Key
 
 Create a .env file in the project folder:
 
